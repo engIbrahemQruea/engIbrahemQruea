@@ -5,9 +5,16 @@
 <br/>
 
 ## 🙋‍♂️ About Me
-- 🔭 I’m currently working as a **Software Engineer** | **Mobile Application Developer** | **Instructor**  
-- 🌱 I’m currently learning **Advanced Flutter**  
-- 👨‍💻 All my projects: [My Repositories](https://github.com/engIbrahemQruea?page=1&tab=repositories)
+- 🔭 I’m currently working as a **Software Engineer** | **Mobile Application Developer** | **Instructor** - 🌱 I’m currently learning **Advanced Flutter** - 👨‍💻 All my projects: [My Repositories](https://github.com/engIbrahemQruea?page=1&tab=repositories)
+- 🚀 **Challenge:** Mastering Logic through [50 Problems Challenge](https://github.com/engIbrahemQruea/Algorithms_Problem-Solving_in_Dart)
+
+<br/>
+
+## 🧩 Problem Solving Journey
+- 🏆 **Logic Mastery:** Solving 50 core algorithmic problems using **Dart** & **C++**.
+- 🛠 **Focus:** Data Structures, Math Algorithms, and Clean Code.
+- 📈 **Current Progress:** ![Progress](https://geps.dev/progress/45?dangerColor=800080&warningColor=ff9900&successColor=00ff00) 
+*(Updated Regularly)*
 
 <br/>
 
@@ -47,7 +54,7 @@
   <a href="https://www.linkedin.com/in/ibrahem-qureai-ba901138a" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:ammarfathy516@gmail.com">
+  <a href="mailto:ibrahem.qureai.pro@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" alt="Gmail" />
   </a>
   <a href="https://mostaql.com/u/engIbrahemQruea/portfolio" target="_blank">
