@@ -29,7 +29,7 @@ I'm a **Software Engineer and Flutter & Dart Mobile Application Developer** pass
 
 | Project | Description | Repository |
 |---|---|---|
-| DVLD Management System | Flutter-based driving license department management system using Clean Architecture. | [View Project](https://github.com/engIbrahemQruea) |
+| DVLD Management System | Flutter-based driving license department management system using Clean Architecture. | [View Project](https://github.com/engIbrahemQruea/Flutter-Portfolio-Lab/blob/621bf6ae31c2d2bfe289f8833bcef7d04a6b9c33/apps/dvld/README.md#code-quality-and-standards) |
 | Algorithms & Problem Solving | Practicing algorithms and problem-solving using Dart. | [View Repository](https://github.com/engIbrahemQruea/Algorithms_Problem-Solving_in_Dart) |
 
 ## 🧩 Problem Solving Journey
